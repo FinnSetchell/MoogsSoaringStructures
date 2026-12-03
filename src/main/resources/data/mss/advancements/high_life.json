@@ -1,0 +1,69 @@
+{
+  "parent": "mss:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:stone_bricks",
+      "id": "minecraft:stone_bricks"
+    },
+    "title": {
+      "translate": "advancements.mss.high_life.title",
+      "fallback": "Living the high life"
+    },
+    "description": {
+      "translate": "advancements.mss.high_life.description",
+      "fallback": "Find the Large Tower, White House or Diorite House"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "large_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:large_tower",
+            "structures": [
+              "mss:large_tower"
+            ]
+          }
+        }
+      }
+    },
+    "white_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:white_house",
+            "structures": [
+              "mss:white_house"
+            ]
+          }
+        }
+      }
+    },
+    "diorite_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:diorite_house",
+            "structures": [
+              "mss:diorite_house"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "large_tower",
+      "white_house",
+      "diorite_house"
+    ]
+  ]
+}

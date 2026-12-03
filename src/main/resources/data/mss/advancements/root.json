@@ -1,0 +1,517 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:feather",
+      "id": "minecraft:feather"
+    },
+    "title": {
+      "translate": "advancements.mss.root.title",
+      "fallback": "High hopes"
+    },
+    "description": {
+      "translate": "advancements.mss.root.description",
+      "fallback": "Discover one of Moog's Soaring Structures"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/end.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:arena",
+            "structures": [
+              "mss:arena"
+            ]
+          }
+        }
+      }
+    },
+    "birch_river": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:birch_river",
+            "structures": [
+              "mss:birch_river"
+            ]
+          }
+        }
+      }
+    },
+    "calcite_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:calcite_house",
+            "structures": [
+              "mss:calcite_house"
+            ]
+          }
+        }
+      }
+    },
+    "castle_ruin": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:castle_ruin",
+            "structures": [
+              "mss:castle_ruin"
+            ]
+          }
+        }
+      }
+    },
+    "castle_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:castle_tower",
+            "structures": [
+              "mss:castle_tower"
+            ]
+          }
+        }
+      }
+    },
+    "cherry_river": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:cherry_river",
+            "structures": [
+              "mss:cherry_river"
+            ]
+          }
+        }
+      }
+    },
+    "desert_pyramid": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:desert_pyramid",
+            "structures": [
+              "mss:desert_pyramid"
+            ]
+          }
+        }
+      }
+    },
+    "desert_well": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:desert_well",
+            "structures": [
+              "mss:desert_well"
+            ]
+          }
+        }
+      }
+    },
+    "diorite_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:diorite_house",
+            "structures": [
+              "mss:diorite_house"
+            ]
+          }
+        }
+      }
+    },
+    "frozen_pond": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:frozen_pond",
+            "structures": [
+              "mss:frozen_pond"
+            ]
+          }
+        }
+      }
+    },
+    "jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:jungle",
+            "structures": [
+              "mss:jungle"
+            ]
+          }
+        }
+      }
+    },
+    "large_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:large_tower",
+            "structures": [
+              "mss:large_tower"
+            ]
+          }
+        }
+      }
+    },
+    "leaf_hollow": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:leaf_hollow",
+            "structures": [
+              "mss:leaf_hollow"
+            ]
+          }
+        }
+      }
+    },
+    "mangrove": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:mangrove",
+            "structures": [
+              "mss:mangrove"
+            ]
+          }
+        }
+      }
+    },
+    "muddy_water_hole": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:muddy_water_hole",
+            "structures": [
+              "mss:muddy_water_hole"
+            ]
+          }
+        }
+      }
+    },
+    "mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:mushroom",
+            "structures": [
+              "mss:mushroom"
+            ]
+          }
+        }
+      }
+    },
+    "nether_portal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:nether_portal",
+            "structures": [
+              "mss:nether_portal"
+            ]
+          }
+        }
+      }
+    },
+    "palm_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:palm_island",
+            "structures": [
+              "mss:palm_island"
+            ]
+          }
+        }
+      }
+    },
+    "red_sand": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:red_sand",
+            "structures": [
+              "mss:red_sand"
+            ]
+          }
+        }
+      }
+    },
+    "small_deepslate_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:small_deepslate_house",
+            "structures": [
+              "mss:small_deepslate_house"
+            ]
+          }
+        }
+      }
+    },
+    "small_oak_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:small_oak_house",
+            "structures": [
+              "mss:small_oak_house"
+            ]
+          }
+        }
+      }
+    },
+    "small_pond": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:small_pond",
+            "structures": [
+              "mss:small_pond"
+            ]
+          }
+        }
+      }
+    },
+    "small_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:small_tower",
+            "structures": [
+              "mss:small_tower"
+            ]
+          }
+        }
+      }
+    },
+    "spruce_huts": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:spruce_huts",
+            "structures": [
+              "mss:spruce_huts"
+            ]
+          }
+        }
+      }
+    },
+    "taiga": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:taiga",
+            "structures": [
+              "mss:taiga"
+            ]
+          }
+        }
+      }
+    },
+    "tree_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_1",
+            "structures": [
+              "mss:tree_1"
+            ]
+          }
+        }
+      }
+    },
+    "tree_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_2",
+            "structures": [
+              "mss:tree_2"
+            ]
+          }
+        }
+      }
+    },
+    "tree_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_3",
+            "structures": [
+              "mss:tree_3"
+            ]
+          }
+        }
+      }
+    },
+    "tree_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_4",
+            "structures": [
+              "mss:tree_4"
+            ]
+          }
+        }
+      }
+    },
+    "tree_5": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_5",
+            "structures": [
+              "mss:tree_5"
+            ]
+          }
+        }
+      }
+    },
+    "tree_6": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_6",
+            "structures": [
+              "mss:tree_6"
+            ]
+          }
+        }
+      }
+    },
+    "tree_7": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_7",
+            "structures": [
+              "mss:tree_7"
+            ]
+          }
+        }
+      }
+    },
+    "tree_8": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:tree_8",
+            "structures": [
+              "mss:tree_8"
+            ]
+          }
+        }
+      }
+    },
+    "volcano": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:volcano",
+            "structures": [
+              "mss:volcano"
+            ]
+          }
+        }
+      }
+    },
+    "white_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:white_house",
+            "structures": [
+              "mss:white_house"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arena",
+      "birch_river",
+      "calcite_house",
+      "castle_ruin",
+      "castle_tower",
+      "cherry_river",
+      "desert_pyramid",
+      "desert_well",
+      "diorite_house",
+      "frozen_pond",
+      "jungle",
+      "large_tower",
+      "leaf_hollow",
+      "mangrove",
+      "muddy_water_hole",
+      "mushroom",
+      "nether_portal",
+      "palm_island",
+      "red_sand",
+      "small_deepslate_house",
+      "small_oak_house",
+      "small_pond",
+      "small_tower",
+      "spruce_huts",
+      "taiga",
+      "tree_1",
+      "tree_2",
+      "tree_3",
+      "tree_4",
+      "tree_5",
+      "tree_6",
+      "tree_7",
+      "tree_8",
+      "volcano",
+      "white_house"
+    ]
+  ]
+}

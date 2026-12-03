@@ -1,0 +1,41 @@
+{
+  "parent": "mss:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:bow",
+      "id": "minecraft:bow"
+    },
+    "title": {
+      "translate": "advancements.mss.arena.title",
+      "fallback": "Arena-line rush"
+    },
+    "description": {
+      "translate": "advancements.mss.arena.description",
+      "fallback": "Find the Arena in the sky"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mss:arena",
+            "structures": [
+              "mss:arena"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arena"
+    ]
+  ]
+}
