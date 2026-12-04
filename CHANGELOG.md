@@ -2,7 +2,7 @@
 
 ---
 
-## [2.2.1]
+## [2.3.0]
 
 ### Added
 - Chests on the floating islands can now hold maps to 13 other places, from the Arena and the Volcano to the Muddy Water Hole
