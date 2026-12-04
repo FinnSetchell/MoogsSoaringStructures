@@ -7,6 +7,7 @@
 ### Added
 - Chests on the floating islands can now hold maps to 13 other places, from the Arena and the Volcano to the Muddy Water Hole
   - The blank map in the Arena's dungeon chests is now a map to the Volcano
+- Added advancements for finding the sky islands, from the Arena and the Volcano to the Cloud nine challenge
 
 ### Fixed
 - Chests on Minecraft 26.3 now give full stacks and enchanted items, the same as on older versions
@@ -14,7 +15,7 @@
 - Chests that couldn't be opened because of a block above them now open
 
 ### Changed
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 
 ---
 
