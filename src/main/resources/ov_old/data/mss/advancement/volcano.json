@@ -1,0 +1,45 @@
+{
+  "parent": "mss:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:magma_block"
+    },
+    "title": {
+      "translate": "advancements.mss.volcano.title",
+      "fallback": "Lava-ly view"
+    },
+    "description": {
+      "translate": "advancements.mss.volcano.description",
+      "fallback": "Find the floating Volcano"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "volcano": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:volcano"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "volcano"
+    ]
+  ]
+}

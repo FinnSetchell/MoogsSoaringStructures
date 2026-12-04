@@ -18,5 +18,19 @@
   "filled_map.mss.desert_pyramid_map": "Desert Pyramid Map",
   "filled_map.mss.nether_portal_island_map": "Nether Portal Island Map",
   "filled_map.mss.taiga_island_map": "Taiga Island Map",
-  "filled_map.mss.muddy_water_hole_map": "Muddy Water Hole Map"
+  "filled_map.mss.muddy_water_hole_map": "Muddy Water Hole Map",
+  "advancements.mss.root.title": "High hopes",
+  "advancements.mss.root.description": "Discover one of Moog's Soaring Structures",
+  "advancements.mss.arena.title": "Arena-line rush",
+  "advancements.mss.arena.description": "Find the Arena in the sky",
+  "advancements.mss.volcano.title": "Lava-ly view",
+  "advancements.mss.volcano.description": "Find the floating Volcano",
+  "advancements.mss.high_life.title": "Living the high life",
+  "advancements.mss.high_life.description": "Find the Large Tower, White House or Diorite House",
+  "advancements.mss.castle_top.title": "Top of the castle to ya",
+  "advancements.mss.castle_top.description": "Loot the chest at the top of a Castle Tower",
+  "advancements.mss.trees.title": "Tree-mendous",
+  "advancements.mss.trees.description": "Find a floating tree",
+  "advancements.mss.cloud_nine.title": "Cloud nine",
+  "advancements.mss.cloud_nine.description": "Find nine of the rarest sky islands"
 }

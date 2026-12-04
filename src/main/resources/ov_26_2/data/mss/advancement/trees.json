@@ -1,0 +1,178 @@
+{
+  "parent": "mss:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_sapling"
+    },
+    "title": {
+      "translate": "advancements.mss.trees.title",
+      "fallback": "Tree-mendous"
+    },
+    "description": {
+      "translate": "advancements.mss.trees.description",
+      "fallback": "Find a floating tree"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "tree_1": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_1"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_2": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_2"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_3": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_3"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_4": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_4"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_5": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_5"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_6": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_6"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_7": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_7"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "tree_8": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "minecraft:location": {
+                "structures": [
+                  "mss:tree_8"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tree_1",
+      "tree_2",
+      "tree_3",
+      "tree_4",
+      "tree_5",
+      "tree_6",
+      "tree_7",
+      "tree_8"
+    ]
+  ]
+}

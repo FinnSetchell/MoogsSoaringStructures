@@ -1,0 +1,216 @@
+{
+  "parent": "mss:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra"
+    },
+    "title": {
+      "translate": "advancements.mss.cloud_nine.title",
+      "fallback": "Cloud nine"
+    },
+    "description": {
+      "translate": "advancements.mss.cloud_nine.description",
+      "fallback": "Find nine of the rarest sky islands"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "arena": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:arena"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "volcano": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:volcano"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "white_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:white_house"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "large_tower": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:large_tower"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "diorite_house": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:diorite_house"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "red_sand": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:red_sand"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "muddy_water_hole": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:muddy_water_hole"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "mushroom": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:mushroom"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "palm_island": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "structures": [
+                  "mss:palm_island"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "arena"
+    ],
+    [
+      "volcano"
+    ],
+    [
+      "white_house"
+    ],
+    [
+      "large_tower"
+    ],
+    [
+      "diorite_house"
+    ],
+    [
+      "red_sand"
+    ],
+    [
+      "muddy_water_hole"
+    ],
+    [
+      "mushroom"
+    ],
+    [
+      "palm_island"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}

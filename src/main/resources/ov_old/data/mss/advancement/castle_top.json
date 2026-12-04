@@ -1,0 +1,33 @@
+{
+  "parent": "mss:high_life",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond"
+    },
+    "title": {
+      "translate": "advancements.mss.castle_top.title",
+      "fallback": "Top of the castle to ya"
+    },
+    "description": {
+      "translate": "advancements.mss.castle_top.description",
+      "fallback": "Loot the chest at the top of a Castle Tower"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "loot": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "mss:castle_tower_top"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot"
+    ]
+  ]
+}
